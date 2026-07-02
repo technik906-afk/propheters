@@ -67,7 +67,9 @@ export default function Hero() {
         </h1>
         <div className="pt-12">
           <a
-            href="#release"
+            href="https://music.yandex.ru/artist/21705126"
+            target="_blank"
+            rel="noopener noreferrer"
             className="inline-block bg-secondary-container text-on-secondary-container px-12 py-4 font-headline-md text-headline-md glitch-hover transition-all duration-75 uppercase"
           >
             СЛУШАТЬ
