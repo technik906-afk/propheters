@@ -1,0 +1,103 @@
+.section {
+  padding: 5rem 1rem;
+  background: var(--bg-low);
+  border-top: 1px solid var(--border);
+}
+
+.inner {
+  max-width: 720px;
+  margin: 0 auto;
+}
+
+.accent {
+  width: 3rem;
+  height: 3px;
+  background: var(--accent);
+  margin-bottom: 1.5rem;
+}
+
+.title {
+  font-family: var(--font-bebas), sans-serif;
+  font-size: clamp(3rem, 12vw, 6rem);
+  letter-spacing: 0.15em;
+  line-height: 1;
+  margin-bottom: 2.5rem;
+}
+
+/* ── Cards ── */
+.list {
+  display: flex;
+  flex-direction: column;
+}
+
+.card {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+  padding: 1.25rem 1rem;
+  border: 1px solid var(--border);
+  border-top: none;
+  background: var(--bg-card);
+  transition: background 0.15s, border-color 0.15s;
+}
+
+.list .card:first-child {
+  border-top: 1px solid var(--border);
+}
+
+.card:hover {
+  background: var(--bg-card-high);
+  border-color: var(--accent);
+}
+
+.cardTag {
+  font-family: var(--font-mono), monospace;
+  font-size: 0.65rem;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  color: var(--accent);
+  min-width: 2rem;
+}
+
+.cardInfo {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+
+.cardName {
+  font-family: var(--font-bebas), sans-serif;
+  font-size: 1.4rem;
+  letter-spacing: 0.1em;
+  line-height: 1;
+}
+
+.cardHandle {
+  font-family: var(--font-mono), monospace;
+  font-size: 0.65rem;
+  color: var(--text-muted);
+  letter-spacing: 0.06em;
+}
+
+.cardArrow {
+  color: var(--accent);
+  font-size: 1.1rem;
+  transition: transform 0.15s;
+}
+
+.card:hover .cardArrow {
+  transform: translateX(5px);
+}
+
+/* ── Desktop ── */
+@media (min-width: 768px) {
+  .section {
+    padding: 8rem 3rem;
+  }
+
+  .card {
+    padding: 1.5rem 1.5rem;
+    gap: 2rem;
+  }
+}

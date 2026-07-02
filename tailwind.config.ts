@@ -1,0 +1,68 @@
+import type { Config } from 'tailwindcss'
+
+const config: Config = {
+  darkMode: 'class',
+  content: ['./src/**/*.{js,ts,jsx,tsx,mdx}'],
+  theme: {
+    extend: {
+      colors: {
+        'surface':                    '#121414',
+        'surface-dim':                '#121414',
+        'surface-bright':             '#383939',
+        'surface-container-lowest':   '#0d0e0f',
+        'surface-container-low':      '#1a1c1c',
+        'surface-container':          '#1e2020',
+        'surface-container-high':     '#292a2a',
+        'surface-container-highest':  '#343535',
+        'on-surface':                 '#e3e2e2',
+        'on-surface-variant':         '#c4c7c7',
+        'inverse-surface':            '#e3e2e2',
+        'inverse-on-surface':         '#2f3131',
+        'outline':                    '#8e9192',
+        'outline-variant':            '#444748',
+        'surface-tint':               '#c9c6c5',
+        'primary':                    '#c9c6c5',
+        'on-primary':                 '#313030',
+        'primary-container':          '#0a0a0a',
+        'on-primary-container':       '#7b7979',
+        'inverse-primary':            '#5f5e5e',
+        'secondary':                  '#ffb3b2',
+        'on-secondary':               '#680012',
+        'secondary-container':        '#ff525c',
+        'on-secondary-container':     '#5b000f',
+        'background':                 '#121414',
+        'on-background':              '#e3e2e2',
+        'surface-variant':            '#343535',
+      },
+      fontFamily: {
+        'display-lg':        ['"Bebas Neue"', 'sans-serif'],
+        'display-lg-mobile': ['"Bebas Neue"', 'sans-serif'],
+        'headline-lg':       ['"Bebas Neue"', 'sans-serif'],
+        'headline-md':       ['"Bebas Neue"', 'sans-serif'],
+        'body-lg':           ['Inter', 'sans-serif'],
+        'body-md':           ['Inter', 'sans-serif'],
+        'label-mono':        ['"JetBrains Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg':        ['96px', { lineHeight: '90%', letterSpacing: '-0.02em', fontWeight: '400' }],
+        'display-lg-mobile': ['56px', { lineHeight: '90%', fontWeight: '400' }],
+        'headline-lg':       ['48px', { lineHeight: '100%', letterSpacing: '0.05em', fontWeight: '400' }],
+        'headline-md':       ['32px', { lineHeight: '110%', fontWeight: '400' }],
+        'body-lg':           ['18px', { lineHeight: '160%', fontWeight: '400' }],
+        'body-md':           ['16px', { lineHeight: '160%', fontWeight: '400' }],
+        'label-mono':        ['12px', { lineHeight: '100%', letterSpacing: '0.1em', fontWeight: '500' }],
+      },
+      spacing: {
+        'margin-mobile':  '16px',
+        'margin-desktop': '64px',
+        'unit':           '8px',
+        'gutter':         '24px',
+        'section-gap':    '128px',
+        'container-max':  '1440px',
+      },
+    },
+  },
+  plugins: [],
+}
+
+export default config
