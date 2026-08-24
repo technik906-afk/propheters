@@ -1,3 +1,5 @@
+import GlitchText from './GlitchText'
+
 // Все концертные фото для кинолены (без лого и обложки альбома)
 const PHOTOS = [
   '4B6xjrA8lJk1NrVlcjI6TV84K9RCv0li8ynnXhzBtywJplivLvuoaQNcwut8hse8EF_LiQzRSFdwUzUyviUiWzpF.jpg',
@@ -63,7 +65,7 @@ export default function Hero() {
       {/* Контент */}
       <div className="relative z-10 space-y-4">
         <h1 className="font-display-lg-mobile text-display-lg-mobile tracking-tight text-on-surface drop-shadow-2xl">
-          THE PROPHETERS
+          <GlitchText text="THE PROPHETERS" />
         </h1>
         <div className="pt-12">
           <a
